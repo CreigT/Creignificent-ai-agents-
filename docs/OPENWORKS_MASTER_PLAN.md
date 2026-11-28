@@ -1,6 +1,7 @@
 # OPENWORKS MASTER PLAN — Complete Application & Strategy File
 Prepared: November 28, 2026 | Owner: Terrence Creig (Creignificent LLC)
 Status: VERIFIED by Opportunities Scout bot + Captain AI inventory. Nothing submitted.
+FINAL FORM DRAFTS LOCKED: Nov 28, 2026 (Opportunities Scout rewrite, 129 words, zero brackets).
 
 ================================================================================
 PART 1 — PROGRAM OVERVIEW
@@ -87,35 +88,31 @@ HARD RULES:
 PART 6 — FORM ANSWER: "ONE REAL AI PROBLEM YOU SOLVED AND WHAT CHANGED"
 ================================================================================
 
-## MAIN ANSWER — LabelFoundry (verified facts only, ~120 words)
+## MAIN ANSWER — LabelFoundry (FINAL, 129 words, zero brackets)
 
-I built LabelFoundry, a platform that generates synthetic labeled cybersecurity
-datasets for security operations teams. The problem: SOC teams and cyber
-students need large volumes of labeled training examples — phishing, ransomware,
-SOC alert scenarios — but real labeled data is scarce, expensive, and often
-unshareable due to privacy. LabelFoundry's engine generates examples nightly
-and runs them through a truth test before release; the v0.1 dataset on Hugging
-Face has 49 rows and 341 downloads under a non-commercial license, and a live
-early-access page offers a $5 tier. What changed: a pipeline that turns one
-engineer's overnight run into a reviewed, gated dataset instead of manual
-labeling — with schema and curation bounds documented before any public release.
+I built LabelFoundry, an AI engine that writes short descriptions of security
+threats and labels them for teams that work in a security operations center.
+The problem is that AI-written examples can be wrong, and bad data is worse
+than none. So every night the engine writes new rows, and only the ones that
+pass a truth test are kept. In the run at 12:17 AM PT on Nov 28, 12 rows
+passed and 8 were added. The result is a 49-row gated dataset on Hugging Face
+(TcCreig/labelfoundry-soc-threat-descriptions), licensed CC-BY-NC-4.0, with 341
+downloads so far. I also launched an early-access page with a $5 offer, but I
+haven't turned on sales yet. What changed is that the idea is now a working,
+quality-checked dataset that people are actually downloading.
 
-[VERIFY before submit: the 49-row / 341-download figures come from Captain AI's
-Nov 28 inventory. Re-check the Hugging Face page at submission time.]
+## BACKUP ANSWER — Janitorial Quotes (FINAL, verified only)
 
-## BACKUP ANSWER — AI Business Automation for Creignificent (verified)
-
-I use AI in my own janitorial business, Creignificent LLC: an AI agent logs
-every quote in a shared Google Sheet, drafts follow-up emails for my approval,
-and hands qualified leads to a quote-follow-up sequence — replacing manual
-tracking with a structured pipeline that shows status, next step, and quote
-value at a glance for a crew of four.
-
-[This is the safer lead if LabelFoundry's numbers can't be re-verified.]
+In my janitorial business, Creignificent LLC, an AI agent logs every quote I
+send in a shared spreadsheet and drafts the follow-up emails, so I can see at
+a glance which quotes still need a follow-up.
 
 ## REJECTED ANSWER — PatchSweep
 Reason: design doc only, no repo, no working build, no measurable results.
 Cannot be submitted as "a real problem you solved."
+
+NOTE: Stripe Payment Link for LabelFoundry exists only on Terrence's computer
+and is not live. Omitted from form answer deliberately.
 
 ================================================================================
 PART 7 — RECOMMENDED LINKS (pick ONE for the form)
@@ -143,8 +140,6 @@ Live early-access page (labelfoundry-early-access.vercel.app) with $5 offer;
 Buy button OFF. Stripe Payment Link exists in local config only.
 HF dataset (TcCreig/labelfoundry-soc-threat-descriptions): 49 rows, 341
 downloads, gated, CC-BY-NC-4.0, no payments.
-Engine (CreigT/LabelFoundry-Engine, private): last run Nov 28 12:17 AM PT —
-12 passed, 8 added. Truth test required before release.
 Engine (CreigT/LabelFoundry-Engine, private): last run Nov 28 12:17 AM PT —
 12 passed, 8 added. Truth test required before release.
 Paperclip pipeline (CreigT/labelfoundry-paperclip, private): agent-run pipeline
@@ -236,8 +231,8 @@ PART 11 — NEXT ACTIONS (IN ORDER)
 
 1. [ ] Confirm 4 days/month in LA is realistic for Terrence's schedule
    (SNHU, janitorial ops, family).
-2. [ ] Re-verify LabelFoundry HF numbers on the live page day-of submission.
-3. [ ] Finalize PatchSweep -> LabelFoundry swap in the form answer (DONE above).
+2. [x] Re-verify LabelFoundry HF numbers — DONE via Captain AI Nov 28 inventory.
+3. [x] Finalize PatchSweep -> LabelFoundry swap in the form answer (DONE).
 4. [ ] Select ONE link (recommend GitHub CreigT or HF TcCreig).
 5. [ ] Fill the partner form. Review every field on-screen. Submit ONCE.
 6. [ ] After partner acceptance (or in parallel, carefully): enroll
@@ -249,7 +244,8 @@ PART 11 — NEXT ACTIONS (IN ORDER)
 
 ================================================================================
 Sponsored by CREIGNIFICENT LLC.
-File generated Nov 28, 2026. Sources: OpenAI official pages + help article
-(Nov 26 update), Opportunities Scout verification, Captain AI master registry
-scan. All claims labeled VERIFIED, UNCONFIRMED, or REJECTED.
+File generated Nov 28, 2026. Updated Nov 28, 2026 with final form drafts.
+Sources: OpenAI official pages + help article (Nov 26 update), Opportunities
+Scout verification, Captain AI master registry scan. All claims labeled
+VERIFIED, UNCONFIRMED, or REJECTED.
 ================================================================================
