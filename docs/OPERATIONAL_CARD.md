@@ -51,4 +51,4 @@ Bring ScamShield's card to match-code status: add `docs/OPERATIONAL_CARD.md` to 
 
 ## Related
 
-- Unified security layer operational card (WardenAi, IdMA, PAMF, AetherMesh, HybridSecure): **pending**. It has been drafted but not yet written to any repository in the Creignificent GitHub organization.
+- Unified security layer operational card: [docs/SECURITY_LAYER_CARD.md](SECURITY_LAYER_CARD.md) (WardenAi, IdMA, SAIEC, agentshield-ai, -hybridsecure-ai-systems, agentpassport, plus AetherMesh-Control-Plane as related).
