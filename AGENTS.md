@@ -44,6 +44,12 @@ Working master inventory. Status starts at CONCEPT until repository evidence sup
 38. RecallWatch AI — Consumer Safety — CONCEPT
 39. FoodRescue AI — Public/Industry — CONCEPT
 40. DayMate AI — Life — CONCEPT
+41. [NetSentinel](https://github.com/Creignificent/netsentinel) — Cybersecurity — PRODUCTION
+   - Purpose: free, read-only home network device inventory; nothing leaves your home network.
+   - Live: https://netsentinel-five.vercel.app
+   - CARD_PRESENT: yes · CARD_MATCHES_CODE: yes · ZERO_TRUST_PROTOCOL: enforced
+   - CARD_VERIFIED_AT: ff7ad98fd03bb61839e8b01c2e4fa5fdadda1a25 (2026-11-29)
+   - Card: https://github.com/Creignificent/netsentinel/blob/ff7ad98fd03bb61839e8b01c2e4fa5fdadda1a25/docs/OPERATIONAL_CARD.md
 
 ## Promotion rule
 
