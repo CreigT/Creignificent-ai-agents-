@@ -122,9 +122,10 @@ Every entry carries the three required card fields: `CARD_PRESENT`, `CARD_MATCHE
     - Purpose: planned AI-assisted security event explainer.
     - Private repository. Inspected at `cb859663a52b11d5abfde134b01c79392dcc4ca2`: the tree contains only `README.md`; no application source, tests, or `docs/OPERATIONAL_CARD.md`.
     - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
-49. [AgentPassport](https://github.com/CreigT/agentpassport) — Commerce — CONCEPT
+49. [AgentPassport](https://github.com/CreigT/agentpassport) — Commerce — CONCEPT (demo-only, non-enforcing)
     - Purpose: local browser demo that approves or denies a requested amount against a spending limit; it does not move money.
-    - Private repository. Inspected at `41489cbaa3b4c22a3cf9e6c5112b6e2593ef37e8`: five static files (`index.html`, `app.js`, `styles.css`, `motion.css`, `README.md`); decisions and history live in `localStorage` (`app.js:9-12`); no tests and no `docs/OPERATIONAL_CARD.md`.
+    - DEMO-ONLY / NON-ENFORCING: the limit, the decision and the history run in browser JavaScript and `localStorage` (`app.js:9-12`), so anyone with the browser can change them and no server checks anything. It is not a security control. Stays CONCEPT; it cannot be promoted while it enforces nothing on a server.
+    - Private repository. Inspected at `77de3e86b927943b733c034b30e01038d4410925` (2026-11-29; parent `41489cbaa3b4c22a3cf9e6c5112b6e2593ef37e8`). That commit adds a page banner and README notice saying it is a browser-only demo that enforces nothing, plus `tests/demo-notice.test.mjs` (4 tests: banner, README, client-only logic, styles) and a `test` workflow; CI `test` succeeded at that commit. Decision logic is unchanged. No `docs/OPERATIONAL_CARD.md`.
     - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 50. [SNHU Python Labs](https://github.com/CreigT/SNHU-IT140-Python-Labs) — Life — OUT_OF_SCOPE
     - OUT_OF_SCOPE: SNHU IT-140 coursework scripts (Module 1 variables, input, and type conversion), inspected at `6d67ab9705347e1a94863d29310fe4290b97f8aa`. Not an AI agent and not a security product, so the card-as-gate rule does not apply.
