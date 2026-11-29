@@ -127,9 +127,15 @@ PART 7 — RECOMMENDED LINKS (pick ONE for the form)
 PART 8 — PROJECT INVENTORY (from Captain AI, Nov 28, 2026)
 ================================================================================
 
-Master registry: CreigT/Creignificent-ai-agents-/AGENTS.md — 45 entries listed,
-42 CONCEPT, 1 WORKING (#27 ScamShield AI), 1 PRODUCTION (#41 NetSentinel), 1 OUT_OF_SCOPE (#43 Medi-Claim Checker). 195 GitHub repos total scanned.
-NOTE: 7 priority projects below are NOT in the registry — registry needs update.
+Master registry: CreigT/Creignificent-ai-agents-/AGENTS.md — 51 entries listed
+(re-counted Nov 29, 2026), 47 CONCEPT (including #49 AgentPassport, labeled
+demo-only, non-enforcing), 1 WORKING (#27 ScamShield AI), 1 PRODUCTION (#41
+NetSentinel), 2 OUT_OF_SCOPE (#43 Medi-Claim Checker, #50 SNHU Python Labs).
+195 GitHub repos total scanned.
+NOTE: of the 7 unregistered priority projects below, WardenAI was added on
+Nov 29 (#51, CONCEPT). The other 6 are still NOT in the registry: LabelFoundry,
+SecureQuote Lite, HushPic, Paperclip (third-party fork), the daily commerce
+modules and ThreatSphere. ScamShield AI was already registered (#27).
 
 ## Closest to Revenue
 
@@ -156,7 +162,7 @@ LAUNCH_CHECKLIST.md step 1: create free Postgres (Neon/Supabase), set
 DATABASE_URL. Then session secret, Stripe test mode, email.
 No op card.
 
-WARDENAI — Not in registry. Prototype.
+WARDENAI — Registry #51, CONCEPT (added Nov 29). Prototype.
 Repo: CreigT/WardenAi. Zero-trust control for AI agents: allow/review/deny
 each action, audit log, kill switch. Op card + verify walkthrough + hybrid
 crypto doc exist. No deployment found. Stripe plan code exists, no keys.
@@ -179,7 +185,7 @@ payments verified. No op cards.
 
 THREATSPHERE — Has op card. Feeds the PatchSweep story (CISA KEV monitoring).
 
-## CONCEPT (39 registry agents) — selected matches
+## CONCEPT (47 registry entries as of Nov 29) — selected matches
 #5 LeadForge (LEADFORGEv3) | #6 ContractShield (live on Vercel) |
 #26 HomeSafe (live on Vercel) | #28 ProofCart, #30 ReturnGuard, #35
 RenewalWatch, #38 RecallWatch, #40 DayMate (mostly stubs) | #1 Opportunity
@@ -220,8 +226,9 @@ PART 10 — RISKS AND GAPS
 4. LABELFOUNDRY BUY BUTTON IS OFF — the $5 Stripe link is local-only. If
    OpenAI asks for proof of sales, there are none yet. Downloads (341) are
    the verifiable metric.
-5. REGISTRY DRIFT — 7 priority projects missing from AGENTS.md. Captain AI
-   offered to add them; needs Terrence's yes.
+5. REGISTRY DRIFT — 6 priority projects still missing from AGENTS.md
+   (LabelFoundry, SecureQuote Lite, HushPic, Paperclip, daily commerce
+   modules, ThreatSphere). WardenAI was added Nov 29 (#51).
 6. SECUREQUOTE LITE HAS NO OP CARD — violates the Nov 7 standard for
    security-relevant repos. Fix before any public push.
 
@@ -237,7 +244,8 @@ PART 11 — NEXT ACTIONS (IN ORDER)
 5. [ ] Fill the partner form. Review every field on-screen. Submit ONCE.
 6. [ ] After partner acceptance (or in parallel, carefully): enroll
    Creignificent on the business side for free help + ChatGPT Business.
-7. [ ] Approve Captain AI's registry update for the 7 missing projects.
+7. [ ] Approve Captain AI's registry update for the 6 still-missing projects
+   (WardenAI added Nov 29 as #51).
 8. [ ] Add op card to SecureQuote Lite per the Nov 7 standard.
 9. [ ] Turn on LabelFoundry's live Stripe link ONLY with explicit yes.
 10. [ ] NOTHING submitted without Terrence's explicit yes at each step.

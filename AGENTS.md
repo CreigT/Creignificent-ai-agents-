@@ -133,7 +133,7 @@ Every entry carries the three required card fields: `CARD_PRESENT`, `CARD_MATCHE
     - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 51. [WardenAi](https://github.com/CreigT/WardenAi) — Cybersecurity — CONCEPT
     - Purpose: AI workflow authorization and policy gate; the live provider example is the Gmail send path.
-    - Public repository. Inspected at `b94993c4041ddb5015ad4a28087c0281a9434bf0` (current `main` as of 2026-11-29; parent `90599ac211050a407198b4b439b20ee5260167f0`). `docs/OPERATIONAL_CARD.md` is present. That card was not re-verified claim-by-claim in this registration pass, so `CARD_MATCHES_CODE` is no and status is capped at CONCEPT. A GitHub Actions workflow (`.github/workflows/test.yml`) was added in this HEAD commit.
+    - Public repository. Re-inspected at `eaaffa4421ad6df17ff6ffdac60060256e13a255` (current `main` as of 2026-11-29; parent `b94993c4041ddb5015ad4a28087c0281a9434bf0`, which added the `test` workflow). `eaaffa4` moves the store from `/tmp` to a durable local SQLite file (`WARDEN_DB_PATH`) and makes production refuse a `/tmp` or unwritable path; `npm test` 23 passed locally and in CI. `docs/OPERATIONAL_CARD.md` is present but was not re-verified claim-by-claim, so `CARD_MATCHES_CODE` is no and status is capped at CONCEPT.
     - CARD_PRESENT: yes · CARD_MATCHES_CODE: no · ZERO_TRUST_PROTOCOL: unverified
 
 ## Card-as-gate rule
