@@ -110,6 +110,30 @@ Every entry carries the three required card fields: `CARD_PRESENT`, `CARD_MATCHE
     - Purpose: production-named variant of SlotRescue AI with auth, a claim-lock test, billing hooks, and optional Gemini drafting.
     - Inspected at 9cf569a68fb848170c28468f529b0a774be29c65: one test (`tests/claim-lock.test.mjs`), no `docs/OPERATIONAL_CARD.md`. No verified card, so status is capped at CONCEPT despite the repository name.
     - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
+46. [CyberGuard AI](https://github.com/CreigT/cyberguard-ai) — Cybersecurity — CONCEPT
+    - Purpose: local-first defensive source and log scanner with deterministic checks, optional local Ollama review, and a human approval gate.
+    - Private repository. Inspected at `c6abe8fd67d5248a8439927a3fb7e027b6ced8a2`: `server.py`, `app.js`, and `test_scanner.py` are present; no `docs/OPERATIONAL_CARD.md`.
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
+47. [God's Eye CyberOps](https://github.com/CreigT/gods-eye-view-cyberops) — Cybersecurity — CONCEPT
+    - Purpose: defensive cyber and infrastructure intelligence dashboard with an explainable risk engine and a human approval gate.
+    - Private repository. Inspected at `3cae339d38cb0c64623399f0fea3ff639b35bfb8`: API routes, tests, and docs are present; no `docs/OPERATIONAL_CARD.md`. The README still lists connecting a real database and proving tenant isolation as open P0 work.
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
+48. [Secure Stack AI](https://github.com/CreigT/secure-stack-ai-v1) — Cybersecurity — CONCEPT
+    - Purpose: planned AI-assisted security event explainer.
+    - Private repository. Inspected at `cb859663a52b11d5abfde134b01c79392dcc4ca2`: the tree contains only `README.md`; no application source, tests, or `docs/OPERATIONAL_CARD.md`.
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
+49. [AgentPassport](https://github.com/CreigT/agentpassport) — Commerce — CONCEPT
+    - Purpose: local browser demo that approves or denies a requested amount against a spending limit; it does not move money.
+    - Private repository. Inspected at `41489cbaa3b4c22a3cf9e6c5112b6e2593ef37e8`: five static files (`index.html`, `app.js`, `styles.css`, `motion.css`, `README.md`); decisions and history live in `localStorage` (`app.js:9-12`); no tests and no `docs/OPERATIONAL_CARD.md`.
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
+50. [SNHU Python Labs](https://github.com/CreigT/SNHU-IT140-Python-Labs) — Life — OUT_OF_SCOPE
+    - OUT_OF_SCOPE: SNHU IT-140 coursework scripts (Module 1 variables, input, and type conversion), inspected at `6d67ab9705347e1a94863d29310fe4290b97f8aa`. Not an AI agent and not a security product, so the card-as-gate rule does not apply.
+    - Private repository.
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
+51. [WardenAi](https://github.com/CreigT/WardenAi) — Cybersecurity — CONCEPT
+    - Purpose: AI workflow authorization and policy gate; the live provider example is the Gmail send path.
+    - Public repository. Inspected at `b94993c4041ddb5015ad4a28087c0281a9434bf0` (current `main` as of 2026-11-29; parent `90599ac211050a407198b4b439b20ee5260167f0`). `docs/OPERATIONAL_CARD.md` is present. That card was not re-verified claim-by-claim in this registration pass, so `CARD_MATCHES_CODE` is no and status is capped at CONCEPT. A GitHub Actions workflow (`.github/workflows/test.yml`) was added in this HEAD commit.
+    - CARD_PRESENT: yes · CARD_MATCHES_CODE: no · ZERO_TRUST_PROTOCOL: unverified
 
 ## Card-as-gate rule
 
