@@ -24,10 +24,10 @@ This repository is the master catalog and rulebook for all Creignificent AI agen
 ## 3. Current enforcement
 
 - The card-as-gate rule ([CARD_GATE.md](CARD_GATE.md)) is active as of the commit that added this card.
-- 41 registry entries are tracked in [AGENTS.md](../AGENTS.md). Every entry carries the three required card fields: `CARD_PRESENT`, `CARD_MATCHES_CODE`, `ZERO_TRUST_PROTOCOL`.
+- 45 registry entries are tracked in [AGENTS.md](../AGENTS.md). Every entry carries the three required card fields: `CARD_PRESENT`, `CARD_MATCHES_CODE`, `ZERO_TRUST_PROTOCOL`.
 - NetSentinel (#41) is verified: card present, card matches code, zero-trust enforced, `CARD_VERIFIED_AT` pinned to `ff7ad98fd03bb61839e8b01c2e4fa5fdadda1a25`.
 - ScamShield (#27) is flagged `DOWNGRADE_REVIEW`: it is labeled WORKING and has a security audit and an operational card at `CreigT/scamshield-ai` `docs/OPERATIONAL_CARD.md` (added in `2d638af37ccc8f56b637a6f2a76e198800a8c7e3` on 2026-11-07), but the card is unverified against the code at `cd1577c34ac419717928d1fd5ed93986146537dc` (`CARD_MATCHES_CODE: no`). Its label is not auto-changed; the review window runs through December 29, 2026.
-- The other 39 entries have no verified card on record and remain CONCEPT.
+- The other 42 CONCEPT entries have no verified card on record. Medi-Claim Checker (#43) is listed as OUT_OF_SCOPE.
 - Enforcement is manual. There is no CI or automated check in this repository; Terrence is the only approver for promotions and demotions.
 
 ## 4. Explicit non-goals
@@ -39,7 +39,7 @@ This repository is the master catalog and rulebook for all Creignificent AI agen
 
 ## 5. Verification points
 
-1. Open [AGENTS.md](../AGENTS.md). Every one of the 41 entries has `CARD_PRESENT`, `CARD_MATCHES_CODE` and `ZERO_TRUST_PROTOCOL` sub-bullets.
+1. Open [AGENTS.md](../AGENTS.md). Every one of the 45 entries has `CARD_PRESENT`, `CARD_MATCHES_CODE` and `ZERO_TRUST_PROTOCOL` sub-bullets.
 2. Any entry above CONCEPT has `CARD_PRESENT: yes`, `CARD_MATCHES_CODE: yes` and a `CARD_VERIFIED_AT` commit hash, or carries a `DOWNGRADE_REVIEW` flag.
 3. This card's claims match the repository contents: the folder list in section 2 matches the actual top-level files and folders, there is no application source and no `.github/workflows/` directory, and the entry count in section 3 matches AGENTS.md.
 4. Read access check: the repository is public. Write access check: `gh api repos/CreigT/Creignificent-ai-agents-/collaborators` lists only `CreigT`.

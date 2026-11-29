@@ -93,6 +93,21 @@ Every entry carries the three required card fields: `CARD_PRESENT`, `CARD_MATCHE
     - CARD_PRESENT: yes · CARD_MATCHES_CODE: yes · ZERO_TRUST_PROTOCOL: enforced
     - CARD_VERIFIED_AT: ff7ad98fd03bb61839e8b01c2e4fa5fdadda1a25 (2026-11-29)
     - Card: https://github.com/Creignificent/netsentinel/blob/ff7ad98fd03bb61839e8b01c2e4fa5fdadda1a25/docs/OPERATIONAL_CARD.md
+42. [TerraSwarm](https://github.com/Creignificent/terra-swarm) — Public/Industry — CONCEPT
+    - Purpose: multi-agent scaffold for custom microbial consortia bioremediation kits.
+    - Inspected at 5304aee53bba10b3f641a429efde0eaa94ae73c1: `agents/` contains base, diagnostics, design, and orchestrator only; no tests and no `docs/OPERATIONAL_CARD.md`.
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
+43. [Medi-Claim Checker](https://github.com/Creignificent/medi-claim-checker) — Life — OUT_OF_SCOPE
+    - OUT_OF_SCOPE: static educational Medicare claims checklist for seniors (HTML and printables only, inspected at bdcdda93aacdd2e6c86f00f9ac9253fd903ae03a). Not an AI agent and not security-relevant, so the card-as-gate rule does not apply.
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
+44. [SlotRescue AI](https://github.com/Creignificent/slotrescue-ai) — Commerce — CONCEPT
+    - Purpose: appointment recovery command center for service businesses.
+    - Inspected at 04464197f6bc7e088039ede2ee9012b426b89f59: README describes an implementation-in-progress Next.js/Supabase scaffold; no tests and no `docs/OPERATIONAL_CARD.md`.
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
+45. [SlotRescue AI production](https://github.com/Creignificent/slotrescue-ai-production) — Commerce — CONCEPT
+    - Purpose: production-named variant of SlotRescue AI with auth, a claim-lock test, billing hooks, and optional Gemini drafting.
+    - Inspected at 9cf569a68fb848170c28468f529b0a774be29c65: one test (`tests/claim-lock.test.mjs`), no `docs/OPERATIONAL_CARD.md`. No verified card, so status is capped at CONCEPT despite the repository name.
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 
 ## Card-as-gate rule
 
