@@ -127,8 +127,8 @@ PART 7 — RECOMMENDED LINKS (pick ONE for the form)
 PART 8 — PROJECT INVENTORY (from Captain AI, Nov 28, 2026)
 ================================================================================
 
-Master registry: CreigT/Creignificent-ai-agents-/AGENTS.md — 40 agents listed,
-39 CONCEPT, 1 WORKING (#27 ScamShield AI). 195 GitHub repos total scanned.
+Master registry: CreigT/Creignificent-ai-agents-/AGENTS.md — 45 entries listed,
+42 CONCEPT, 1 WORKING (#27 ScamShield AI), 1 PRODUCTION (#41 NetSentinel), 1 OUT_OF_SCOPE (#43 Medi-Claim Checker). 195 GitHub repos total scanned.
 NOTE: 7 priority projects below are NOT in the registry — registry needs update.
 
 ## Closest to Revenue
