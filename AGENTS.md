@@ -89,10 +89,10 @@ Every entry carries the three required card fields: `CARD_PRESENT`, `CARD_MATCHE
     - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 41. [NetSentinel](https://github.com/Creignificent/netsentinel) — Cybersecurity — PRODUCTION
     - Purpose: free, read-only home network device inventory; nothing leaves your home network.
-    - Live: https://netsentinel-five.vercel.app
+    - Live: https://netsentinel-five.vercel.app (production deploy dpl_GC1rFEr55AKPs59EJj5BbGYzy2Tp still serves application files from ff7ad98fd03bb61839e8b01c2e4fa5fdadda1a25; docs-only card refresh, no redeploy).
     - CARD_PRESENT: yes · CARD_MATCHES_CODE: yes · ZERO_TRUST_PROTOCOL: enforced
-    - CARD_VERIFIED_AT: ff7ad98fd03bb61839e8b01c2e4fa5fdadda1a25 (2026-11-29)
-    - Card: https://github.com/Creignificent/netsentinel/blob/ff7ad98fd03bb61839e8b01c2e4fa5fdadda1a25/docs/OPERATIONAL_CARD.md
+    - CARD_VERIFIED_AT: 89031676001a6680409ba5e4f16e3ad559b90404 (2026-11-29)
+    - Card: https://github.com/Creignificent/netsentinel/blob/89031676001a6680409ba5e4f16e3ad559b90404/docs/OPERATIONAL_CARD.md
 42. [TerraSwarm](https://github.com/Creignificent/terra-swarm) — Public/Industry — CONCEPT
     - Purpose: multi-agent scaffold for custom microbial consortia bioremediation kits.
     - Inspected at 5304aee53bba10b3f641a429efde0eaa94ae73c1: `agents/` contains base, diagnostics, design, and orchestrator only; no tests and no `docs/OPERATIONAL_CARD.md`.
