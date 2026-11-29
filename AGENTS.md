@@ -59,8 +59,8 @@ Every entry carries the three required card fields: `CARD_PRESENT`, `CARD_MATCHE
 26. HomeSafe AI — Life — CONCEPT
     - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 27. [ScamShield AI](agents/scamshield-ai/README.md) — Cybersecurity — WORKING
-    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
-    - DOWNGRADE_REVIEW: labeled WORKING without a card (has a security audit, [AUDIT.md](agents/scamshield-ai/AUDIT.md), but no operational card). Status not auto-changed; review window through 2026-12-29; Terrence decides.
+    - CARD_PRESENT: yes · CARD_MATCHES_CODE: no · ZERO_TRUST_PROTOCOL: unverified
+    - DOWNGRADE_REVIEW: labeled WORKING; card is present at `docs/OPERATIONAL_CARD.md` in `CreigT/scamshield-ai` (added in `2d638af37ccc8f56b637a6f2a76e198800a8c7e3` on 2026-11-07) but unverified against the code at `cd1577c34ac419717928d1fd5ed93986146537dc` until that check is completed. Status not auto-changed; review window through 2026-12-29; Terrence decides. Has a security audit: [AUDIT.md](agents/scamshield-ai/AUDIT.md).
 28. ProofCart AI — Commerce — CONCEPT
     - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 29. ClaimReady AI — Business — CONCEPT

@@ -26,7 +26,7 @@ This repository is the master catalog and rulebook for all Creignificent AI agen
 - The card-as-gate rule ([CARD_GATE.md](CARD_GATE.md)) is active as of the commit that added this card.
 - 41 registry entries are tracked in [AGENTS.md](../AGENTS.md). Every entry carries the three required card fields: `CARD_PRESENT`, `CARD_MATCHES_CODE`, `ZERO_TRUST_PROTOCOL`.
 - NetSentinel (#41) is verified: card present, card matches code, zero-trust enforced, `CARD_VERIFIED_AT` pinned to `ff7ad98fd03bb61839e8b01c2e4fa5fdadda1a25`.
-- ScamShield (#27) is flagged `DOWNGRADE_REVIEW`: it is labeled WORKING and has a security audit, but no operational card. Its label is not auto-changed; the review window runs through December 29, 2026.
+- ScamShield (#27) is flagged `DOWNGRADE_REVIEW`: it is labeled WORKING and has a security audit and an operational card at `CreigT/scamshield-ai` `docs/OPERATIONAL_CARD.md` (added in `2d638af37ccc8f56b637a6f2a76e198800a8c7e3` on 2026-11-07), but the card is unverified against the code at `cd1577c34ac419717928d1fd5ed93986146537dc` (`CARD_MATCHES_CODE: no`). Its label is not auto-changed; the review window runs through December 29, 2026.
 - The other 39 entries have no verified card on record and remain CONCEPT.
 - Enforcement is manual. There is no CI or automated check in this repository; Terrence is the only approver for promotions and demotions.
 
