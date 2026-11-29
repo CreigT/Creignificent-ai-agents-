@@ -17,7 +17,7 @@ This repository is the master catalog and rulebook for all Creignificent AI agen
   - `agents/`: registration notes and audits for agents (currently `agents/scamshield-ai/`). No application source.
   - `docs/`: architecture, setup, release checklist, card gate, this card, and the OpenWorks master plan.
   - `templates/`: starter files for new agents (README and operational card stubs).
-- **Access.** Read access is public (the repository is public). Write access is Terrence-only by policy. As of this commit, the repository is owned by the personal account `CreigT` and `CreigT` is its only collaborator. The `main` branch has no branch protection rule configured.
+- **Access.** Read access is public (the repository is public). Write access is Terrence-only by policy. As of this commit, the repository is owned by the personal account `CreigT` and `CreigT` is its only collaborator. The `main` branch is protected: a pull request is required before merging, force pushes and deletions are blocked, and admin enforcement is off.
 - **Secrets and data (moved here from the README's former "Security Boundary" section).** Never commit API keys, passwords, tokens, customer data, private business data, production databases, signing secrets, or credentials. `.env.example` holds placeholders only.
 - **Agent claims are not trusted by default.** A registry status is a record, not proof. Promotion depends on the evidence in each agent's own repository and on a verified operational card pinned to an exact commit.
 
@@ -47,7 +47,7 @@ This repository is the master catalog and rulebook for all Creignificent AI agen
 
 ## 6. Next secure step
 
-Bring ScamShield's card to match-code status: add `docs/OPERATIONAL_CARD.md` to `CreigT/scamshield-ai`, verify it against that repository's code, pin `CARD_VERIFIED_AT` to the exact commit, and record its `ZERO_TRUST_PROTOCOL` status in the registry. Terrence approves the result before the `DOWNGRADE_REVIEW` flag is cleared.
+Bring ScamShield's card to match-code status: the card is already present at `CreigT/scamshield-ai` `docs/OPERATIONAL_CARD.md` (`CARD_PRESENT: yes`) but is unverified against the code at `cd1577c34ac419717928d1fd5ed93986146537dc` (`CARD_MATCHES_CODE: no`). Verify the card against that repository's code, pin `CARD_VERIFIED_AT` to the exact commit, and record its `ZERO_TRUST_PROTOCOL` status in the registry. Terrence approves the result before the `DOWNGRADE_REVIEW` flag is cleared.
 
 ## Related
 
