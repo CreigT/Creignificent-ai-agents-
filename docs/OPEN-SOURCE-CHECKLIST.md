@@ -24,6 +24,17 @@
 - [ ] examples/
 - [ ] “Sponsored by CREIGNIFICENT LLC” retained in project presentation
 
+## Operational Card and Card Gate
+Required from the first commit for every agent-related or security-relevant repository. See [CARD_GATE.md](CARD_GATE.md).
+- [ ] docs/OPERATIONAL_CARD.md exists (start from [templates/OPERATIONAL_CARD-TEMPLATE.md](../templates/OPERATIONAL_CARD-TEMPLATE.md)) and fits on one page.
+- [ ] Card has all six sections: purpose, trust boundaries, current enforcement, explicit non-goals, verification points, next secure step.
+- [ ] README has explicit SECURE, VERIFY and DOCUMENT sections, each linking to docs/OPERATIONAL_CARD.md.
+- [ ] README includes at least one concrete verification walkthrough.
+- [ ] Card claims were checked against the code; registry records `CARD_PRESENT`, `CARD_MATCHES_CODE` and `ZERO_TRUST_PROTOCOL`.
+- [ ] `CARD_VERIFIED_AT` is pinned to the exact full commit hash that was verified.
+- [ ] Claimed status does not exceed the card-gate cap (no matching card: CONCEPT; WORKING: partial or enforced; PRODUCTION: enforced).
+- [ ] Promotion approved by Terrence.
+
 ## Source
 - [ ] Core workflow is implemented for claimed maturity.
 - [ ] Demo behavior is not described as production functionality.

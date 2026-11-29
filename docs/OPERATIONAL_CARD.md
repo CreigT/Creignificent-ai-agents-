@@ -1,0 +1,54 @@
+# Operational Card: Creignificent AI Agents (master registry)
+
+**Repository:** `CreigT/Creignificent-ai-agents-`
+**Sponsored by CREIGNIFICENT LLC.**
+**Scope:** Agent-related and security-relevant (governs every Creignificent AI agent). This card is required by the November 7, 2026 standard and by the [card-as-gate rule](CARD_GATE.md).
+
+## 1. Purpose
+
+This repository is the master catalog and rulebook for all Creignificent AI agents. It records every agent in the [registry](../AGENTS.md), sets the maturity ladder and principles in the [README](../README.md), and defines the gate an agent must pass before its status can be promoted ([CARD_GATE.md](CARD_GATE.md)).
+
+## 2. Trust boundaries
+
+- **Governs and records only.** This repository holds documentation only (Markdown plus `LICENSE`, `.env.example` and `.gitignore`): the registry, standards, checklists, templates and audit notes. It does not execute agent code. Each agent's source code, CI and deployment live in that agent's own repository (for example, ScamShield lives in `CreigT/scamshield-ai`, NetSentinel in `Creignificent/netsentinel`).
+- **Folder structure (what is actually here):**
+  - `AGENTS.md`: the master registry.
+  - `README.md`, `SECURITY.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `LICENSE`, `.env.example`, `.gitignore`: repository governance files.
+  - `agents/`: registration notes and audits for agents (currently `agents/scamshield-ai/`). No application source.
+  - `docs/`: architecture, setup, release checklist, card gate, this card, and the OpenWorks master plan.
+  - `templates/`: starter files for new agents (README and operational card stubs).
+- **Access.** Read access is public (the repository is public). Write access is Terrence-only by policy. As of this commit, the repository is owned by the personal account `CreigT` and `CreigT` is its only collaborator. The `main` branch has no branch protection rule configured.
+- **Secrets and data (moved here from the README's former "Security Boundary" section).** Never commit API keys, passwords, tokens, customer data, private business data, production databases, signing secrets, or credentials. `.env.example` holds placeholders only.
+- **Agent claims are not trusted by default.** A registry status is a record, not proof. Promotion depends on the evidence in each agent's own repository and on a verified operational card pinned to an exact commit.
+
+## 3. Current enforcement
+
+- The card-as-gate rule ([CARD_GATE.md](CARD_GATE.md)) is active as of the commit that added this card.
+- 41 registry entries are tracked in [AGENTS.md](../AGENTS.md). Every entry carries the three required card fields: `CARD_PRESENT`, `CARD_MATCHES_CODE`, `ZERO_TRUST_PROTOCOL`.
+- NetSentinel (#41) is verified: card present, card matches code, zero-trust enforced, `CARD_VERIFIED_AT` pinned to `ff7ad98fd03bb61839e8b01c2e4fa5fdadda1a25`.
+- ScamShield (#27) is flagged `DOWNGRADE_REVIEW`: it is labeled WORKING and has a security audit, but no operational card. Its label is not auto-changed; the review window runs through December 29, 2026.
+- The other 39 entries have no verified card on record and remain CONCEPT.
+- Enforcement is manual. There is no CI or automated check in this repository; Terrence is the only approver for promotions and demotions.
+
+## 4. Explicit non-goals
+
+- Not a code host: agent source code does not live here.
+- Not a CI system: no workflows, builds or automated tests run from this repository.
+- Not a deployment target: nothing in this repository is deployed or served.
+- Not proof of an agent's behavior: the registry records verified evidence; it does not replace verification in the agent's own repository.
+
+## 5. Verification points
+
+1. Open [AGENTS.md](../AGENTS.md). Every one of the 41 entries has `CARD_PRESENT`, `CARD_MATCHES_CODE` and `ZERO_TRUST_PROTOCOL` sub-bullets.
+2. Any entry above CONCEPT has `CARD_PRESENT: yes`, `CARD_MATCHES_CODE: yes` and a `CARD_VERIFIED_AT` commit hash, or carries a `DOWNGRADE_REVIEW` flag.
+3. This card's claims match the repository contents: the folder list in section 2 matches the actual top-level files and folders, there is no application source and no `.github/workflows/` directory, and the entry count in section 3 matches AGENTS.md.
+4. Read access check: the repository is public. Write access check: `gh api repos/CreigT/Creignificent-ai-agents-/collaborators` lists only `CreigT`.
+5. Every relative Markdown link in the repository resolves to a real file.
+
+## 6. Next secure step
+
+Bring ScamShield's card to match-code status: add `docs/OPERATIONAL_CARD.md` to `CreigT/scamshield-ai`, verify it against that repository's code, pin `CARD_VERIFIED_AT` to the exact commit, and record its `ZERO_TRUST_PROTOCOL` status in the registry. Terrence approves the result before the `DOWNGRADE_REVIEW` flag is cleared.
+
+## Related
+
+- Unified security layer operational card (WardenAi, IdMA, PAMF, AetherMesh, HybridSecure): **pending**. It has been drafted but not yet written to any repository in the Creignificent GitHub organization.

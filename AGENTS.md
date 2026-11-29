@@ -4,52 +4,105 @@
 
 Working master inventory. Status starts at CONCEPT until repository evidence supports promotion.
 
+Every entry carries the three required card fields: `CARD_PRESENT`, `CARD_MATCHES_CODE` and `ZERO_TRUST_PROTOCOL`. Status is capped by the [card-as-gate rule](docs/CARD_GATE.md): no verified matching card means CONCEPT at most. `CARD_PRESENT: no` means no verified operational card is recorded in this registry. This repository's own card is [docs/OPERATIONAL_CARD.md](docs/OPERATIONAL_CARD.md).
+
 1. The Opportunity Scout Agent — Research — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 2. AI Industry Reporter — Research — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 3. CleanGuardian AI — Business — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 4. SOC Triage Agent — Cybersecurity — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 5. LeadForge AI — Business — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 6. ContractShield AI — Business — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 7. Contract Sentinel AI — Business — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 8. Wildlife Guardian AI — Public/Industry — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 9. Disaster Response Coordinator AI — Public/Industry — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 10. Museum Curator AI — Public/Industry — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 11. Precision Agriculture AI — Public/Industry — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 12. Marine Pollution Hunter AI — Public/Industry — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 13. Aviation Maintenance AI — Public/Industry — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 14. Court Research Assistant AI — Research — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 15. Water Infrastructure Inspector AI — Public/Industry — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 16. School Safety Coordinator AI — Public/Industry — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 17. Supply Chain Risk AI — Business — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 18. Space Debris Monitor AI — Public/Industry — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 19. BreachMap AI — Cybersecurity — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 20. SellSpark AI — Commerce — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 21. QuotePilot AI — Business — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 22. FollowCart AI — Commerce — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 23. CartRescue AI — Commerce — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 24. DepositFlow AI — Business — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 25. QuoteGuard AI — Business — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 26. HomeSafe AI — Life — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 27. [ScamShield AI](agents/scamshield-ai/README.md) — Cybersecurity — WORKING
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
+    - DOWNGRADE_REVIEW: labeled WORKING without a card (has a security audit, [AUDIT.md](agents/scamshield-ai/AUDIT.md), but no operational card). Status not auto-changed; review window through 2026-12-29; Terrence decides.
 28. ProofCart AI — Commerce — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 29. ClaimReady AI — Business — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 30. ReturnGuard AI — Commerce — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 31. InvoiceChase AI — Business — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 32. ScopeGuard AI — Business — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 33. LeadRescue AI — Business — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 34. DepositDesk AI — Business — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 35. RenewalWatch AI — Business — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 36. ChangeOrder AI — Business — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 37. ProspectLoop AI — Business — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 38. RecallWatch AI — Consumer Safety — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 39. FoodRescue AI — Public/Industry — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 40. DayMate AI — Life — CONCEPT
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 41. [NetSentinel](https://github.com/Creignificent/netsentinel) — Cybersecurity — PRODUCTION
-   - Purpose: free, read-only home network device inventory; nothing leaves your home network.
-   - Live: https://netsentinel-five.vercel.app
-   - CARD_PRESENT: yes · CARD_MATCHES_CODE: yes · ZERO_TRUST_PROTOCOL: enforced
-   - CARD_VERIFIED_AT: ff7ad98fd03bb61839e8b01c2e4fa5fdadda1a25 (2026-11-29)
-   - Card: https://github.com/Creignificent/netsentinel/blob/ff7ad98fd03bb61839e8b01c2e4fa5fdadda1a25/docs/OPERATIONAL_CARD.md
+    - Purpose: free, read-only home network device inventory; nothing leaves your home network.
+    - Live: https://netsentinel-five.vercel.app
+    - CARD_PRESENT: yes · CARD_MATCHES_CODE: yes · ZERO_TRUST_PROTOCOL: enforced
+    - CARD_VERIFIED_AT: ff7ad98fd03bb61839e8b01c2e4fa5fdadda1a25 (2026-11-29)
+    - Card: https://github.com/Creignificent/netsentinel/blob/ff7ad98fd03bb61839e8b01c2e4fa5fdadda1a25/docs/OPERATIONAL_CARD.md
+
+## Card-as-gate rule
+
+The hard gate is defined in [docs/CARD_GATE.md](docs/CARD_GATE.md). In short:
+
+- `CARD_PRESENT`, `CARD_MATCHES_CODE` and `ZERO_TRUST_PROTOCOL` are required fields on every entry.
+- Missing card or failed match check: capped at CONCEPT. WORKING requires a verified matching card with at least `partial` enforcement. PRODUCTION requires `enforced`.
+- New repositories enter as CONCEPT. Existing WORKING/PRODUCTION labels without a valid card are flagged `DOWNGRADE_REVIEW`, not auto-changed. Thirty-day window through December 29, 2026.
+- `CARD_VERIFIED_AT` pins to an exact full commit hash. `OUT_OF_SCOPE` marks non-agent, non-security repositories.
+- Terrence is the only approver for promotions and demotions.
 
 ## Promotion rule
 

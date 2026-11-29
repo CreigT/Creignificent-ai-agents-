@@ -26,11 +26,45 @@ A landing page alone does not advance maturity.
 
 Every released agent should include README.md, LICENSE, SECURITY.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md, .env.example, architecture/setup documentation, appropriate tests, an explicit maturity status, documented human-approval boundaries, and dependency/license review.
 
-See AGENTS.md for the master registry and docs/OPEN-SOURCE-CHECKLIST.md before releasing an agent.
+Every agent-related or security-relevant repository must also include, from its first commit:
 
-## Security Boundary
+- A one-page operational card at `docs/OPERATIONAL_CARD.md` with six sections: purpose, trust boundaries, current enforcement, explicit non-goals, verification points, and next secure step. Start from [templates/OPERATIONAL_CARD-TEMPLATE.md](templates/OPERATIONAL_CARD-TEMPLATE.md).
+- A README with explicit SECURE, VERIFY and DOCUMENT sections that link to the operational card and include at least one concrete verification walkthrough. Start from [templates/AGENT-README-TEMPLATE.md](templates/AGENT-README-TEMPLATE.md).
+- Registry fields `CARD_PRESENT`, `CARD_MATCHES_CODE` and `ZERO_TRUST_PROTOCOL` in [AGENTS.md](AGENTS.md), governed by the [card-as-gate rule](docs/CARD_GATE.md).
 
-Never commit API keys, passwords, tokens, customer data, private business data, production databases, signing secrets, or credentials.
+See [AGENTS.md](AGENTS.md) for the master registry and [docs/OPEN-SOURCE-CHECKLIST.md](docs/OPEN-SOURCE-CHECKLIST.md) before releasing an agent.
+
+## SECURE
+
+This repository governs and records; it does not execute agent code. Its trust boundaries, access model and secrets rules (formerly the README's Security Boundary section) are in the [operational card](docs/OPERATIONAL_CARD.md#2-trust-boundaries). The status any agent may claim is capped by the [card-as-gate rule](docs/CARD_GATE.md).
+
+Walkthrough:
+
+1. Open [docs/OPERATIONAL_CARD.md](docs/OPERATIONAL_CARD.md) and read section 2, Trust boundaries.
+2. Confirm the repository contains only documentation and governance files (Markdown, `LICENSE`, `.env.example`, `.gitignore`) plus the folders `agents/`, `docs/` and `templates/`, with no application source and no `.github/workflows/`.
+3. Run `gh api repos/CreigT/Creignificent-ai-agents-/collaborators --jq '.[].login'` and confirm the only login is `CreigT`.
+
+## VERIFY
+
+Every claim in the [operational card](docs/OPERATIONAL_CARD.md#5-verification-points) must match the repository contents.
+
+Walkthrough:
+
+1. Open [AGENTS.md](AGENTS.md) and confirm every one of the 41 entries has `CARD_PRESENT`, `CARD_MATCHES_CODE` and `ZERO_TRUST_PROTOCOL`.
+2. Confirm every entry above CONCEPT either has `CARD_PRESENT: yes`, `CARD_MATCHES_CODE: yes` and a full-length `CARD_VERIFIED_AT` commit hash, or carries `DOWNGRADE_REVIEW`. Today that means NetSentinel (#41) is verified at `ff7ad98fd03bb61839e8b01c2e4fa5fdadda1a25` and ScamShield (#27) is flagged.
+3. For a verified entry, open the card at the pinned commit (for NetSentinel, the `Card:` link in AGENTS.md) and spot-check one claim against the code at that same commit.
+4. Confirm the card's folder list in section 2 matches the actual top-level files and folders.
+
+## DOCUMENT
+
+- [docs/OPERATIONAL_CARD.md](docs/OPERATIONAL_CARD.md): this repository's operational card.
+- [docs/CARD_GATE.md](docs/CARD_GATE.md): the card-as-gate rule, required fields and markers.
+- [AGENTS.md](AGENTS.md): the master registry.
+- [docs/OPEN-SOURCE-CHECKLIST.md](docs/OPEN-SOURCE-CHECKLIST.md): the release checklist.
+- [templates/](templates/): starter README and operational card for new agents.
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/SETUP.md](docs/SETUP.md).
+
+Walkthrough: when the registry or a rule changes, update the [operational card](docs/OPERATIONAL_CARD.md) in the same commit, then re-run the VERIFY steps above.
 
 ## Architecture
 
