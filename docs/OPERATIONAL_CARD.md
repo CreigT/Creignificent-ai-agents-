@@ -26,7 +26,7 @@ This repository is the master catalog and rulebook for all Creignificent AI agen
 - The card-as-gate rule ([CARD_GATE.md](CARD_GATE.md)) is active as of the commit that added this card.
 - 45 registry entries are tracked in [AGENTS.md](../AGENTS.md). Every entry carries the three required card fields: `CARD_PRESENT`, `CARD_MATCHES_CODE`, `ZERO_TRUST_PROTOCOL`.
 - NetSentinel (#41) is verified: card present, card matches code, zero-trust enforced, `CARD_VERIFIED_AT` pinned to `89031676001a6680409ba5e4f16e3ad559b90404`. Production deploy `dpl_GC1rFEr55AKPs59EJj5BbGYzy2Tp` still serves application files from `ff7ad98fd03bb61839e8b01c2e4fa5fdadda1a25` (docs-only card refresh; no redeploy).
-- ScamShield (#27) is flagged `DOWNGRADE_REVIEW`: it is labeled WORKING and has a security audit and an operational card at `CreigT/scamshield-ai` `docs/OPERATIONAL_CARD.md` (added in `2d638af37ccc8f56b637a6f2a76e198800a8c7e3` on 2026-11-07), but the card is unverified against the code at `cd1577c34ac419717928d1fd5ed93986146537dc` (`CARD_MATCHES_CODE: no`). Its label is not auto-changed; the review window runs through December 29, 2026.
+- ScamShield (#27) is flagged `DOWNGRADE_REVIEW`: it is labeled WORKING and has a security audit and an operational card at `CreigT/scamshield-ai` `docs/OPERATIONAL_CARD.md` (added in `2d638af37ccc8f56b637a6f2a76e198800a8c7e3` on 2026-11-07). The card was checked against current `main` `cd1577c34ac419717928d1fd5ed93986146537dc` on 2026-11-29 (`pytest`: 12 passed). `CARD_MATCHES_CODE` remains no: the card's claim that audit records only hash, verdict, and evidence codes does not fully hold (`POST /api/check` writes additional fields; `POST /api/check-upload` omits `evidence_codes` and writes `filename`). Raw bodies are not stored. Other card claims hold in code. Status is not auto-changed; the review window runs through December 29, 2026.
 - The other 42 CONCEPT entries have no verified card on record. Medi-Claim Checker (#43) is listed as OUT_OF_SCOPE.
 - Enforcement is manual. There is no CI or automated check in this repository; Terrence is the only approver for promotions and demotions.
 
@@ -47,7 +47,7 @@ This repository is the master catalog and rulebook for all Creignificent AI agen
 
 ## 6. Next secure step
 
-Bring ScamShield's card to match-code status: the card is already present at `CreigT/scamshield-ai` `docs/OPERATIONAL_CARD.md` (`CARD_PRESENT: yes`) but is unverified against the code at `cd1577c34ac419717928d1fd5ed93986146537dc` (`CARD_MATCHES_CODE: no`). Verify the card against that repository's code, pin `CARD_VERIFIED_AT` to the exact commit, and record its `ZERO_TRUST_PROTOCOL` status in the registry. Terrence approves the result before the `DOWNGRADE_REVIEW` flag is cleared.
+Correct ScamShield's operational card so the audit-log claim matches the code, then re-verify at that commit. The 2026-11-29 check at `cd1577c34ac419717928d1fd5ed93986146537dc` found that other card claims hold, but `CARD_MATCHES_CODE` stays no until the audit record description is accurate (and, preferably, a test asserts that the service does not request the user-supplied URL). Terrence approves the result before the `DOWNGRADE_REVIEW` flag is cleared.
 
 ## Related
 
