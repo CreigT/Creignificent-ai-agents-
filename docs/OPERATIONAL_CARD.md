@@ -10,24 +10,24 @@ This repository is the master catalog and rulebook for all Creignificent AI agen
 
 ## 2. Trust boundaries
 
-- **Governs and records only.** This repository holds documentation only (Markdown plus `LICENSE`, `.env.example` and `.gitignore`): the registry, standards, checklists, templates and audit notes. It does not execute agent code. Each agent's source code, CI and deployment live in that agent's own repository (for example, ScamShield lives in `CreigT/scamshield-ai`, NetSentinel in `Creignificent/netsentinel`).
+- **Governs and records only.** This repository holds documentation only (Markdown plus `LICENSE`, `.env.example`, `.gitignore` and `docs/CODEOWNERS`): the registry, standards, checklists, templates and audit notes. It does not execute agent code. Each agent's source code, CI and deployment live in that agent's own repository (for example, ScamShield lives in `CreigT/scamshield-ai`, NetSentinel in `Creignificent/netsentinel`).
 - **Folder structure (what is actually here):**
   - `AGENTS.md`: the master registry.
   - `README.md`, `SECURITY.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `LICENSE`, `.env.example`, `.gitignore`: repository governance files.
   - `agents/`: registration notes and audits for agents (currently `agents/scamshield-ai/`). No application source.
-  - `docs/`: architecture, setup, release checklist, card gate, this card, and the OpenWorks master plan.
+  - `docs/`: architecture, setup, release checklist, card gate, this card, the security layer card, the approver-identity design, the OpenWorks master plan, and `CODEOWNERS` (`* @CreigT`; requests Terrence's review, not enforced).
   - `templates/`: starter files for new agents (README and operational card stubs).
-- **Access.** Read access is public (the repository is public). Write access is Terrence-only by policy. As of this commit, the repository is owned by the personal account `CreigT` and `CreigT` is its only collaborator. The `main` branch is protected: a pull request is required before merging, force pushes and deletions are blocked, and admin enforcement is off.
+- **Access.** Read access is public (the repository is public). Write access is Terrence-only by policy. As of this commit, the repository is owned by the personal account `CreigT` and `CreigT` is its only collaborator. The `main` branch is protected: a pull request is required before merging (0 approvals), force pushes and deletions are blocked, and the rules apply to admins too (`enforce_admins` on since 2026-11-29), so every change goes through a PR. Because agents act as `CreigT`, a merged PR does not prove Terrence approved it (O-10 in the security layer card).
 - **Secrets and data (moved here from the README's former "Security Boundary" section).** Never commit API keys, passwords, tokens, customer data, private business data, production databases, signing secrets, or credentials. `.env.example` holds placeholders only.
 - **Agent claims are not trusted by default.** A registry status is a record, not proof. Promotion depends on the evidence in each agent's own repository and on a verified operational card pinned to an exact commit.
 
 ## 3. Current enforcement
 
 - The card-as-gate rule ([CARD_GATE.md](CARD_GATE.md)) is active as of the commit that added this card.
-- 51 registry entries are tracked in [AGENTS.md](../AGENTS.md). Every entry carries the three required card fields: `CARD_PRESENT`, `CARD_MATCHES_CODE`, `ZERO_TRUST_PROTOCOL`. Three have `CARD_PRESENT: yes` (NetSentinel, ScamShield, and WardenAi). Two have `CARD_MATCHES_CODE: yes` (NetSentinel and ScamShield); WardenAi's card is present but not matched to code.
+- 51 registry entries are tracked in [AGENTS.md](../AGENTS.md). Every entry carries the three required card fields: `CARD_PRESENT`, `CARD_MATCHES_CODE`, `ZERO_TRUST_PROTOCOL`. Three have `CARD_PRESENT: yes` and `CARD_MATCHES_CODE: yes` (NetSentinel, ScamShield, and WardenAi).
 - NetSentinel (#41) is verified: card present, card matches code, zero-trust enforced, `CARD_VERIFIED_AT` pinned to `89031676001a6680409ba5e4f16e3ad559b90404`. Production deploy `dpl_GC1rFEr55AKPs59EJj5BbGYzy2Tp` still serves application files from `ff7ad98fd03bb61839e8b01c2e4fa5fdadda1a25` (docs-only card refresh; no redeploy).
-- ScamShield (#27) is flagged `DOWNGRADE_REVIEW`: it is labeled WORKING and has a security audit and an operational card at `CreigT/scamshield-ai` `docs/OPERATIONAL_CARD.md` (added in `2d638af37ccc8f56b637a6f2a76e198800a8c7e3` on 2026-11-07). The card was re-checked against current `main` `dd9c3842725cafd765ff68cef1ec1d1b881ab832` on 2026-11-29 (`pytest`: 15 passed locally and in GitHub Actions run 46323469692). `CARD_MATCHES_CODE` is yes: audit records now contain only `hash`, `verdict`, and `evidence_codes` for both check endpoints. `CARD_VERIFIED_AT` is pinned to that commit. `ZERO_TRUST_PROTOCOL` remains unverified. Status is not auto-changed; the review window runs through December 29, 2026.
-- There are 47 CONCEPT entries. 46 of them have no card on record; WardenAi (#51) is CONCEPT with `CARD_PRESENT: yes` and `CARD_MATCHES_CODE: no` (the card was not re-verified in the registration pass). Two entries are OUT_OF_SCOPE: Medi-Claim Checker (#43) and SNHU Python Labs (#50).
+- ScamShield (#27) is WORKING with card present, card matches code, zero-trust `partial`, `CARD_VERIFIED_AT` pinned to `94066603959b061d1ec9bdba67fa5da580fc3d76` (`pytest`: 29 passed locally and in GitHub Actions run 46360497794). Its `DOWNGRADE_REVIEW` flag was cleared on 2026-11-29 under Terrence's t110u approval.
+- There are 47 CONCEPT entries. 46 of them have no card on record; WardenAi (#51) is CONCEPT with a verified card (`CARD_MATCHES_CODE: yes`, zero-trust `partial`, `CARD_VERIFIED_AT` `14e1d11b280b0f84a4389ed47834001b3cbaed87`). Two entries are OUT_OF_SCOPE: Medi-Claim Checker (#43) and SNHU Python Labs (#50).
 - Enforcement is manual. There is no CI or automated check in this repository; Terrence is the only approver for promotions and demotions.
 
 ## 4. Explicit non-goals

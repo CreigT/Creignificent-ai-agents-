@@ -1,0 +1,7 @@
+# Code owners. Sponsored by CREIGNIFICENT LLC.
+# Terrence Creig (CreigT) owns everything in this registry.
+# This only requests his review on pull requests. It is NOT enforced:
+# branch protection does not require code-owner review, because agents act as
+# CreigT today and GitHub does not let an author approve their own PR, so
+# requiring it would block every change. See docs/APPROVER_IDENTITY.md (O-10).
+* @CreigT
