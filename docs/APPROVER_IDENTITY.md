@@ -1,6 +1,11 @@
-# Approver identity: design proposal (O-10)
+# Approver identity: design and partial implementation (O-10)
 
-> **Status: PROPOSED. Not implemented. Not enforced.** This document is a design only. It changes no code, no branch protection and no credentials. O-10 in [`SECURITY_LAYER_CARD.md`](SECURITY_LAYER_CARD.md) stays **UNRESOLVED** until code enforces it and a test proves it.
+> **Status: PARTIAL. Built where no new account is needed; NOT enforced.** Approved by Terrence on 2026-11-29 (t110u). What exists now:
+> - **Verifier (Proof A):** `scripts/verify_approval.py` in `CreigT/creignificent-repo-template` (template `main` `2610bb55c42a15aed8535121d564d51b724ff002`), 11 unit tests. It approves a PR only if `CreigT` approved its current head and the author is someone else; anything missing fails closed. It runs as the informational `Approver Identity` workflow, which never blocks. On template PR #2 it reported `NOT APPROVED - author is CreigT` (run 46361330272), as expected.
+> - **CODEOWNERS** `* @CreigT` in the template (`.github/CODEOWNERS`) and in this repo (`docs/CODEOWNERS`). It requests Terrence's review; it is not required.
+> - **`enforce_admins: true`** on `main` here and in the template, so admin pushes no longer bypass the PR rule. PRs still need 0 approvals.
+>
+> **The one remaining step that needs Terrence:** create a separate GitHub machine account (or a GitHub App) for agents, give it write but not admin access to the in-scope repos, and sign the agent box's `gh` in as that account instead of `CreigT`. Agents can't do this. After that: add `--enforce` to the workflow, make `approver-identity` a required status check, require 1 code-owner review, and turn on "Dismiss stale approvals". Proof B (signed commits with an allow-listed key) is not built.
 >
 > Sponsored by **CREIGNIFICENT LLC** · Owner and sole approver: Terrence Creig · Drafted 2026-11-29
 
@@ -46,7 +51,7 @@ For changes that don't go through a PR (for example, a release tag that triggers
 
 ## 3. What code would enforce it later
 
-None of this exists yet. Each item is a separate future change that needs Terrence's approval.
+As of 2026-11-29: the Proof A verifier logic and CODEOWNERS exist in the template (informational, see the status box at the top), and `enforce_admins` is on for this repo and the template. Everything else in this table is future work, and each item needs Terrence's approval.
 
 | Where | What it would do | Test that would prove it |
 |---|---|---|
@@ -72,4 +77,5 @@ Checked on 2026-11-29 (PST) against `CreigT/Creignificent-ai-agents-` `main`:
 - Branch protection on `main`: `gh api repos/CreigT/Creignificent-ai-agents-/branches/main/protection` returned 0 required approving reviews, `enforce_admins: false` and required signatures `false`.
 - The registry's latest commit at the time of drafting (`4dfa6c384350014429e9af577c94fd4a89c99ad6`) has GitHub verification `false`. It was pushed by an agent signed in as `CreigT`, which is the gap described in section 1.
 - No repo in the security layer calls GitHub to verify an approver. This is based on the code read for `SECURITY_LAYER_CARD.md`; there's no new code to check.
+- Update, 2026-11-29 (fifth pass): `enforce_admins` is now `true` on this repo's `main` (see the security layer card, Fifth pass). Required approving reviews stay at 0 and required signatures stay off.
 - **Not verified:** whether a GitHub App can be set up without new paid services (GitHub Apps are free, but that wasn't tested); CODEOWNERS behavior on private repos under the current plan.

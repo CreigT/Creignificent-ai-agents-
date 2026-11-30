@@ -41,7 +41,7 @@ This repository governs and records; it does not execute agent code. Its trust b
 Walkthrough:
 
 1. Open [docs/OPERATIONAL_CARD.md](docs/OPERATIONAL_CARD.md) and read section 2, Trust boundaries.
-2. Confirm the repository contains only documentation and governance files (Markdown, `LICENSE`, `.env.example`, `.gitignore`) plus the folders `agents/`, `docs/` and `templates/`, with no application source and no `.github/workflows/`.
+2. Confirm the repository contains only documentation and governance files (Markdown, `LICENSE`, `.env.example`, `.gitignore`, `docs/CODEOWNERS`) plus the folders `agents/`, `docs/` and `templates/`, with no application source and no `.github/workflows/`.
 3. Run `gh api repos/CreigT/Creignificent-ai-agents-/collaborators --jq '.[].login'` and confirm the only login is `CreigT`.
 
 ## VERIFY
@@ -50,10 +50,24 @@ Every claim in the [operational card](docs/OPERATIONAL_CARD.md#5-verification-po
 
 Walkthrough:
 
-1. Open [AGENTS.md](AGENTS.md) and confirm every one of the 45 entries has `CARD_PRESENT`, `CARD_MATCHES_CODE` and `ZERO_TRUST_PROTOCOL`.
-2. Confirm every entry above CONCEPT either has `CARD_PRESENT: yes`, `CARD_MATCHES_CODE: yes` and a full-length `CARD_VERIFIED_AT` commit hash, or carries `DOWNGRADE_REVIEW`. Today that means NetSentinel (#41) is verified at `89031676001a6680409ba5e4f16e3ad559b90404` (live site still serves `ff7ad98fd03bb61839e8b01c2e4fa5fdadda1a25`) and ScamShield (#27) is flagged.
+1. Open [AGENTS.md](AGENTS.md) and confirm every one of the 51 entries has `CARD_PRESENT`, `CARD_MATCHES_CODE` and `ZERO_TRUST_PROTOCOL`.
+2. Confirm every entry above CONCEPT either has `CARD_PRESENT: yes`, `CARD_MATCHES_CODE: yes` and a full-length `CARD_VERIFIED_AT` commit hash, or carries `DOWNGRADE_REVIEW`. Today that means NetSentinel (#41) is verified at `89031676001a6680409ba5e4f16e3ad559b90404` (live site still serves `ff7ad98fd03bb61839e8b01c2e4fa5fdadda1a25`) and ScamShield (#27) is verified at `94066603959b061d1ec9bdba67fa5da580fc3d76`. No entry is flagged.
 3. For a verified entry, open the card at the pinned commit (for NetSentinel, the `Card:` link in AGENTS.md) and spot-check one claim against the code at that same commit.
 4. Confirm the card's folder list in section 2 matches the actual top-level files and folders.
+
+## How changes land on `main`
+
+`main` is protected and the rules apply to admins too (`enforce_admins: true`, set 2026-11-29). Nobody, including the `CreigT` account, can push to `main` directly. Every change goes through a pull request:
+
+```bash
+git switch -c my-change
+# edit, then commit with the approved identity
+git push -u origin my-change
+gh pr create --base main --fill
+gh pr merge --squash --delete-branch
+```
+
+The PR needs 0 approvals and there are no required checks, so `CreigT` can merge its own PR with `gh`. Force pushes and branch deletion of `main` are blocked. Honest limit: agents also act as `CreigT`, so a merged PR is not proof that Terrence approved it. That needs a separate agent account (O-10, [docs/APPROVER_IDENTITY.md](docs/APPROVER_IDENTITY.md)).
 
 ## DOCUMENT
 
