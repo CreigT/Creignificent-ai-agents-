@@ -172,7 +172,7 @@ Every entry carries the three required card fields: `CARD_PRESENT`, `CARD_MATCHE
     - CARD_VERIFIED_AT: 3e07127a90bec7c32b6cb215f9dc33cbae54c715 (2026-12-07)
     - Card: https://github.com/CreigT/appfoundry/blob/3e07127a90bec7c32b6cb215f9dc33cbae54c715/docs/OPERATIONAL_CARD.md
 
-54. Music Farm — Commerce — PLANNED
+54. [Music Farm](https://github.com/Creignificent/music-farm) — Commerce — PLANNED
     - Priority: App Foundry (#53) takes precedence; do not implement, scaffold, or deploy until Terrence authorizes.
     - Purpose: planned automation-farm architecture for Terrence's existing AI music generation app.
     - Planned agents (eight): Style Keeper, Track Generator, Curator, Visual Forge, Content Drafter, Distribution, Listener Intel, Ops Ledger.
@@ -182,8 +182,10 @@ Every entry carries the three required card fields: `CARD_PRESENT`, `CARD_MATCHE
       - Operational card template addition: a sales-readiness section so every track is born storefront-ready: title, genre tags, BPM, key, preview clip, price tier, and licensing terms (non-exclusive lease vs exclusive).
       - Build order when authorized: Style Keeper and Track Generator first, prove the loop with one real track, then Curator and Visual Forge, then the rest.
       - Stack preference: zero-dollar. Local models on the laptop lab (VS Code, Continue.dev, Ollama/Qwen) for the reasoning agents; Paperclip as orchestrator; free student credits (Google AI Studio, Groq) for heavy generation; Vercel for public-facing pieces; GitHub under Creignificent with the standard operational card (purpose, trust boundaries, non-goals, verification point, SECURE/VERIFY/DOCUMENT sections).
-    - No repository yet.
-    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
+    - Private repository `Creignificent/music-farm` (created 2026-12-08). Docs only at `d302a984ccd1b8ac08e2880d4300cdd78986528f`: `README.md` and `docs/OPERATIONAL_CARD.md`; no code, no agent scaffold, no workflows.
+    - CARD_PRESENT: yes · CARD_MATCHES_CODE: yes · ZERO_TRUST_PROTOCOL: unverified
+    - CARD_VERIFIED_AT: d302a984ccd1b8ac08e2880d4300cdd78986528f (2026-12-08)
+    - Card: https://github.com/Creignificent/music-farm/blob/d302a984ccd1b8ac08e2880d4300cdd78986528f/docs/OPERATIONAL_CARD.md
 
 ## Card-as-gate rule
 
