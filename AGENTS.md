@@ -163,6 +163,13 @@ Every entry carries the three required card fields: `CARD_PRESENT`, `CARD_MATCHE
       - Tested only on Python 3.12 and 3.13.
       - Whether the "Creignificent Ai OS" chat agent drives this repo is unverified.
 
+53. [AppFoundry](https://github.com/CreigT/appfoundry) — Commerce — CONCEPT
+    - Purpose: planned local app factory that runs on Terrence's laptop with local Qwen models via Ollama, with six stations in order: Scout, Builder, Red Team, Publisher (required social media metadata card: OG meta block and `og-image.svg`), Monetize (freemium, free-first: the landing page leads with a fully working free tier, then a "Pro — {{PRICE}}/mo" upgrade placeholder; no Stripe, no real checkout) and Promote (distribution last mile: drafts an X thread, a LinkedIn-style blurb and a 30-second demo script for each shipped app and hands them to PatchPost and Mr. Intell as draft cards only; logs each shipped app in the "AppFoundry Promo Log" Google Sheet; drafts only, the human publishes; no scheduling, no auto-publish).
+    - Private repository. Scaffold at `3e07127a90bec7c32b6cb215f9dc33cbae54c715` (2026-12-07; first scaffold commit `9a79898d7a854f252a735374b62150020310ca3e`): station READMEs, placeholder templates, top-level `README.md` and `docs/OPERATIONAL_CARD.md`; no code, no station implemented.
+    - CARD_PRESENT: yes · CARD_MATCHES_CODE: yes · ZERO_TRUST_PROTOCOL: unverified
+    - CARD_VERIFIED_AT: 3e07127a90bec7c32b6cb215f9dc33cbae54c715 (2026-12-07)
+    - Card: https://github.com/CreigT/appfoundry/blob/3e07127a90bec7c32b6cb215f9dc33cbae54c715/docs/OPERATIONAL_CARD.md
+
 ## Card-as-gate rule
 
 The hard gate is defined in [docs/CARD_GATE.md](docs/CARD_GATE.md). In short:
