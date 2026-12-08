@@ -4,6 +4,8 @@
 
 Working master inventory. Status starts at CONCEPT until repository evidence supports promotion.
 
+Status legend: **PLANNED**: logged for later; not authorized to start; no code.
+
 Every entry carries the three required card fields: `CARD_PRESENT`, `CARD_MATCHES_CODE` and `ZERO_TRUST_PROTOCOL`. Status is capped by the [card-as-gate rule](docs/CARD_GATE.md): no verified matching card means CONCEPT at most. `CARD_PRESENT: no` means no verified operational card is recorded in this registry. This repository's own card is [docs/OPERATIONAL_CARD.md](docs/OPERATIONAL_CARD.md).
 
 1. The Opportunity Scout Agent — Research — CONCEPT
@@ -169,6 +171,19 @@ Every entry carries the three required card fields: `CARD_PRESENT`, `CARD_MATCHE
     - CARD_PRESENT: yes · CARD_MATCHES_CODE: yes · ZERO_TRUST_PROTOCOL: unverified
     - CARD_VERIFIED_AT: 3e07127a90bec7c32b6cb215f9dc33cbae54c715 (2026-12-07)
     - Card: https://github.com/CreigT/appfoundry/blob/3e07127a90bec7c32b6cb215f9dc33cbae54c715/docs/OPERATIONAL_CARD.md
+
+54. Music Farm — Commerce — PLANNED
+    - Priority: App Foundry (#53) takes precedence; do not implement, scaffold, or deploy until Terrence authorizes.
+    - Purpose: planned automation-farm architecture for Terrence's existing AI music generation app.
+    - Planned agents (eight): Style Keeper, Track Generator, Curator, Visual Forge, Content Drafter, Distribution, Listener Intel, Ops Ledger.
+    - Revenue: selling instrumentals on marketplaces such as BeatStars and Airbit (non-exclusive leases and exclusives). Distribution via DistroKid or TuneCore.
+    - Recorded specs (for later; nothing built):
+      - Desktop launcher: Target: Terrence's Mac laptop (not the M1 Mac Mini); Automator Application on its Desktop. It runs a shell script launching the app or opening localhost in the browser. Custom icon via Get Info later. Build only when this project is authorized to start.
+      - Operational card template addition: a sales-readiness section so every track is born storefront-ready: title, genre tags, BPM, key, preview clip, price tier, and licensing terms (non-exclusive lease vs exclusive).
+      - Build order when authorized: Style Keeper and Track Generator first, prove the loop with one real track, then Curator and Visual Forge, then the rest.
+      - Stack preference: zero-dollar. Local models on the laptop lab (VS Code, Continue.dev, Ollama/Qwen) for the reasoning agents; Paperclip as orchestrator; free student credits (Google AI Studio, Groq) for heavy generation; Vercel for public-facing pieces; GitHub under Creignificent with the standard operational card (purpose, trust boundaries, non-goals, verification point, SECURE/VERIFY/DOCUMENT sections).
+    - No repository yet.
+    - CARD_PRESENT: no · CARD_MATCHES_CODE: n/a · ZERO_TRUST_PROTOCOL: unverified
 
 ## Card-as-gate rule
 
