@@ -172,7 +172,7 @@ Every entry carries the three required card fields: `CARD_PRESENT`, `CARD_MATCHE
     - CARD_VERIFIED_AT: 3e07127a90bec7c32b6cb215f9dc33cbae54c715 (2026-12-07)
     - Card: https://github.com/CreigT/appfoundry/blob/3e07127a90bec7c32b6cb215f9dc33cbae54c715/docs/OPERATIONAL_CARD.md
 
-54. VerseFoundry (formerly working title Music Farm) — Commerce — PLANNED
+54. Music Farm — Commerce — PLANNED
     - Priority: App Foundry (#53) takes precedence; do not implement, scaffold, or deploy until Terrence authorizes.
     - Purpose: planned automation-farm architecture for Terrence's existing AI music generation app.
     - Planned agents (eight): Style Keeper, Track Generator, Curator, Visual Forge, Content Drafter, Distribution, Listener Intel, Ops Ledger.
