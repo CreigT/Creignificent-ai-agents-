@@ -1,5 +1,10 @@
 # AI Agent Registry
 
+## CSADS v1.0 — mandatory SEO gate
+
+For applicable public-facing projects, follow [SEO & AI Discoverability Standard](docs/SEO_STANDARD.md) before Agent-Proof approval or new production promotion. Preserve existing status labels until separately reviewed. Agents must implement and verify controls in each target repository; central policy is not proof of compliance.
+
+
 **Sponsored by CREIGNIFICENT LLC.**
 
 Working master inventory. Status starts at CONCEPT until repository evidence supports promotion.
